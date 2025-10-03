@@ -1,2 +1,14 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿Console.Clear();
+double cm, m, km;
+Console.ForegroundColor = ConsoleColor.Cyan;
+Console.Write("Entre com a Medidas(Em Metros): ");
+Console.ResetColor();
+m = Convert.ToDouble(Console.ReadLine());
+cm = m * 100;
+km = m / 1000;
+Console.ForegroundColor = ConsoleColor.Yellow;
+Console.WriteLine("--- Equivalência ---");
+Console.ResetColor();
+Console.WriteLine(cm + " cm");
+Console.WriteLine(m + " m");
+Console.WriteLine(km + " Km");
